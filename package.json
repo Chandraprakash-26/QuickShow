@@ -1,0 +1,16 @@
+{
+  "name": "quickshow",
+  "version": "1.0.0",
+  "description": "QuickShow - Modern Movie Ticket Booking Web Application",
+  "type": "module",
+  "scripts": {
+    "dev": "node dev.js",
+    "server": "npm --prefix server run server",
+    "client": "npm --prefix client run dev",
+    "build": "npm --prefix client run build",
+    "lint": "npm --prefix client run lint"
+  },
+  "keywords": ["movie", "booking", "react", "express", "mongodb", "clerk", "stripe"],
+  "author": "",
+  "license": "ISC"
+}
